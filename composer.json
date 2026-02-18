@@ -34,7 +34,5 @@
                 "PhpMystic\\EloquentExporter\\EloquentExporterServiceProvider"
             ]
         }
-    },
-    "minimum-stability": "dev",
-    "prefer-stable": true
+    }
 }
