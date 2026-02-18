@@ -1,0 +1,40 @@
+{
+    "name": "phpmystic/eloquent-exporter",
+    "description": "Export Eloquent models to CSV & Excel with relationships support.",
+    "keywords": ["laravel", "eloquent", "exporter", "csv", "excel"],
+    "version": "1.0.0",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Mehdi"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "illuminate/support": "^9.0|^10.0|^11.0|^12.0",
+        "phpoffice/phpspreadsheet": "^1.29|^2.0|^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^7.0|^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^9.0|^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PhpMystic\\EloquentExporter\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PhpMystic\\EloquentExporter\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "PhpMystic\\EloquentExporter\\EloquentExporterServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
