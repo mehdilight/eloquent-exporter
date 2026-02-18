@@ -23,12 +23,12 @@ use PhpMystic\EloquentExporter\EloquentExporter;
 // Export all users to CSV
 EloquentExporter::for(User::class)
     ->columns(['name', 'email', 'created_at'])
-    ->toCsv('users.csv');
+    ->toCsv(storage_path('app/exports/users.csv'));
 
 // Export all users to Excel
 EloquentExporter::for(User::class)
     ->columns(['name', 'email', 'created_at'])
-    ->toExcel('users.xlsx');
+    ->toExcel(storage_path('app/exports/users.xlsx'));
 ```
 
 ### From a Query
